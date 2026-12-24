@@ -1,0 +1,12 @@
+# Git ignore file
+.Rproj.user
+*.Rhistory
+*.RData
+*.Ruserdata
+.vscode/
+
+# Ignore large executable
+Git-2.52.0-64-bit.exe
+
+# Ignore PDFs (optional, remove if you want to upload pdfs)
+*.pdf
